@@ -50,11 +50,6 @@ namespace DebugCommandExecutor.Editor
             _textEditor = editorField?.GetValue(null) as TextEditor;
         }
 
-        protected void OnDisable()
-        {
-            EditorConnection.instance.DisconnectAll();
-        }
-
         protected void Awake()
         {
             _history = EditorPrefs.GetString(EditorPrefsHistoryKey)
